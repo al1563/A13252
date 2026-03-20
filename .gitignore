@@ -1,0 +1,7 @@
+# Python cache directories
+__pycache__/
+**/__pycache__/
+
+# Hidden directories (starting with .)
+.*/
+**/.*/
